@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete your account — CityPulse NG</title>
+<meta name="description" content="How to delete your CityPulse account and what is removed.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#080810;
+  --gold:#FF3366;
+  --gold-soft:rgba(255,51,102,0.1);
+  --border:rgba(255,255,255,0.08);
+  --tx1:#ffffff;
+  --tx2:rgba(255,255,255,0.58);
+  --tx3:rgba(255,255,255,0.28);
+  --surface:rgba(255,255,255,0.04);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--black);color:var(--tx1);line-height:1.7}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;background:rgba(8,8,16,0.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.logo{font-size:19px;font-weight:900;display:flex;align-items:center;gap:8px;letter-spacing:-0.5px;text-decoration:none;color:var(--tx1)}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.logo em{color:var(--gold);font-style:normal}
+.back-link{color:var(--tx2);font-size:13px;font-weight:500;text-decoration:none;padding:8px 14px;border-radius:8px;transition:color .18s}
+.back-link:hover{color:var(--tx1)}
+.wrap{max-width:760px;margin:0 auto;padding:140px 24px 100px}
+h1{font-size:clamp(32px,5vw,48px);font-weight:900;letter-spacing:-1.5px;margin-bottom:8px}
+.updated{color:var(--tx3);font-size:13px;margin-bottom:48px}
+h2{font-size:20px;font-weight:800;margin:40px 0 14px;color:var(--tx1)}
+h2:first-of-type{margin-top:0}
+p{color:var(--tx2);font-size:15px;margin-bottom:14px}
+ul{color:var(--tx2);font-size:15px;margin:0 0 14px 20px}
+li{margin-bottom:8px}
+strong{color:var(--tx1);font-weight:600}
+a.inline{color:var(--gold);text-decoration:none}
+a.inline:hover{text-decoration:underline}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:32px}
+footer{border-top:1px solid var(--border);padding:32px 24px;text-align:center;color:var(--tx3);font-size:13px}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="logo"><span class="logo-dot"></span>City<em>Pulse</em></a>
+  <a href="/" class="back-link">← Back to home</a>
+</nav>
+
+<div class="wrap">
+  <h1>Delete your account</h1>
+  <p class="updated">Last updated: 23 December 2026</p>
+
+  <div class="card"><p>You can delete your CityPulse account yourself at any time.</p></div>
+  <h2>In the app</h2>
+  <ol style="color:var(--tx2);font-size:15px;margin:0 0 14px 20px">
+    <li>Sign in to CityPulse, in the app or at <a class="inline" href="https://app.city-pulse.live">app.city-pulse.live</a>.</li>
+    <li>Open <strong>Profile</strong> and choose <strong>Delete my account</strong>.</li>
+    <li>Enter your password and confirm.</li>
+  </ol>
+  <p>If you still have an open order, booking, ticket or refund, finish or cancel it first.</p>
+  <h2>If you cannot sign in</h2>
+  <p>Email <a class="inline" href="mailto:hello@city-pulse.live?subject=Delete%20my%20account">hello@city-pulse.live</a> from the address on your account and ask us to delete it. Businesses should do the same.</p>
+  <h2>What is removed</h2>
+  <ul>
+    <li>Your name, email, phone number, username, bio, area and interests</li>
+    <li>Saved places, addresses, friends, notifications and points</li>
+  </ul>
+  <h2>What stays</h2>
+  <ul>
+    <li>Records of payments, orders and bookings, without your name, because the law and payment disputes require them</li>
+    <li>Reviews you wrote, shown as "Deleted user"</li>
+    <li>Chats with a business, so problems with an order can still be sorted out</li>
+  </ul>
+</div>
+
+<footer>© 2026 CityPulse NG. All rights reserved.</footer>
+
+</body>
+</html>
