@@ -239,9 +239,9 @@ footer a:hover{color:var(--gold)}
 .scroll-progress span{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold),var(--violet),var(--cyan))}
 
 /* hero layout */
-.hero{min-height:auto;display:block;text-align:left;padding:118px 40px 70px}
+.hero{min-height:auto;display:block;text-align:left;padding:104px 40px 64px}
 .hero-inner{position:relative;z-index:2;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
-.hero h1{font-size:clamp(42px,6.2vw,80px);letter-spacing:-2.5px;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,5.6vw,72px);letter-spacing:-2.5px;margin-bottom:18px}
 .hero-sub{margin:0 0 26px;max-width:520px;font-size:clamp(16px,1.6vw,18px);line-height:1.7}
 .grad-text{background:linear-gradient(100deg,#FF3366 0%,#FF7A59 30%,#7C5CFF 65%,#00D4FF 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 6s ease-in-out infinite alternate}
 @keyframes gradShift{to{background-position:100% 0}}
@@ -270,7 +270,8 @@ footer a:hover{color:var(--gold)}
 @property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
 .wl-card{position:relative;border-radius:24px;padding:26px;border:1.5px solid transparent;background:linear-gradient(var(--card2),var(--card2)) padding-box,conic-gradient(from var(--ang),rgba(255,51,102,.9),rgba(124,92,255,.7),rgba(0,212,255,.8),rgba(255,51,102,.15),rgba(255,51,102,.9)) border-box;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 60px rgba(255,51,102,.12);animation:spinBorder 6s linear infinite;max-width:560px}
 @keyframes spinBorder{to{--ang:360deg}}
-.wl-card.flash{animation:spinBorder 6s linear infinite,cardFlash 1.1s ease}
+.wl-card.reveal{animation:revealIn .8s cubic-bezier(.2,.7,.2,1) var(--d,0s) forwards,spinBorder 6s linear infinite}
+.wl-card.flash,.wl-card.reveal.flash{opacity:1;transform:none;animation:spinBorder 6s linear infinite,cardFlash 1.1s ease}
 @keyframes cardFlash{0%,100%{box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 60px rgba(255,51,102,.12)}40%{box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 6px rgba(255,51,102,.35),0 0 90px rgba(255,51,102,.45)}}
 .wl-kicker{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--cyan);margin-bottom:10px}
 .live-dot{width:8px;height:8px;border-radius:50%;background:#2BE38A;box-shadow:0 0 0 0 rgba(43,227,138,.6);animation:livePulse 1.8s infinite;flex-shrink:0;display:inline-block}
@@ -328,7 +329,7 @@ footer a:hover{color:var(--gold)}
 
 /* phone stage */
 .hero-visual{display:flex;justify-content:center}
-.phone-stage{position:relative;width:min(300px,80%);aspect-ratio:591/1280;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.phone-stage{position:relative;width:min(260px,70%);aspect-ratio:591/1280;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
 .hero-phone{width:100%;border-radius:40px;animation:bob 6s ease-in-out infinite;box-shadow:0 50px 100px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06),0 0 90px rgba(255,51,102,.22)}
 @keyframes bob{50%{transform:translateY(-12px)}}
 .ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(255,255,255,.08);transform:translate(-50%,-50%);pointer-events:none}
