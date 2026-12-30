@@ -465,7 +465,7 @@ img{max-width:100%;height:auto}
   <div class="nav-links">
     <a href="#for-users" class="nav-link">For Users</a>
     <a href="#for-vendors" class="nav-link">For Businesses</a>
-    <a href="https://app.city-pulse.live" class="nav-link nav-app">Open the app</a>
+    <template class="at-launch"><a href="https://app.city-pulse.live" class="nav-link nav-app">Open the app</a></template>
     <a href="#waitlist" class="nav-cta" data-jump-waitlist>Join the waitlist</a>
   </div>
 </nav>
@@ -505,7 +505,7 @@ img{max-width:100%;height:auto}
               <a class="share-btn x" data-share="x" href="#" target="_blank" rel="noopener">Post on X</a>
               <button type="button" class="share-btn copy" data-share="copy">Copy link</button>
             </div>
-            <a class="app-link" href="https://app.city-pulse.live">Open the app now →</a>
+            <template class="at-launch"><a class="app-link" href="https://app.city-pulse.live">Open the app now →</a></template>
           </div>
         </div>
 
@@ -520,7 +520,7 @@ img{max-width:100%;height:auto}
 
       <div class="hero-links reveal" style="--d:.32s">
         <a class="owner-link" href="#for-vendors">Own a restaurant, venue or hotel? <strong>List your business →</strong></a>
-        <a class="ghost-link" href="https://app.city-pulse.live">Or open the app now</a>
+        <template class="at-launch"><a class="ghost-link" href="https://app.city-pulse.live">Or open the app now</a></template>
       </div>
     </div>
 
@@ -720,7 +720,7 @@ img{max-width:100%;height:auto}
   <div class="cta-inner">
     <span class="wl-kicker"><span class="live-dot"></span>Early access</span>
     <h2 class="cta-title">Don't miss<br><span class="grad-text">the Lagos launch.</span></h2>
-    <p class="cta-sub">CityPulse is open across Nigeria and launching first in Lagos. Leave your email for launch news and offers, or <a href="https://app.city-pulse.live" style="color:var(--gold);font-weight:700">open the app</a> now.</p>
+    <p class="cta-sub">CityPulse is open across Nigeria and launching first in Lagos. Leave your email for launch news and offers<template class="at-launch">, or <a href="https://app.city-pulse.live" style="color:var(--gold);font-weight:700">open the app</a> now</template>.</p>
     <div class="wl-card wl-card-cta">
       <div class="form-wrap">
         <form class="waitlist-form" id="ctaForm" novalidate onsubmit="submitUser(event,'ctaForm','ctaSuccess','ctaEmail','ctaBtn')">
@@ -739,7 +739,7 @@ img{max-width:100%;height:auto}
             <a class="share-btn x" data-share="x" href="#" target="_blank" rel="noopener">Post on X</a>
             <button type="button" class="share-btn copy" data-share="copy">Copy link</button>
           </div>
-          <a class="app-link" href="https://app.city-pulse.live">Open the app now →</a>
+          <template class="at-launch"><a class="app-link" href="https://app.city-pulse.live">Open the app now →</a></template>
         </div>
       </div>
       <div class="wl-proof wl-proof-cta" aria-hidden="true"><span class="live-dot"></span><span class="proof-mirror">Be one of the first on the list</span></div>
@@ -762,7 +762,7 @@ img{max-width:100%;height:auto}
 
 <footer>
   <div class="footer-logo"><div class="logo-dot"></div>City<em style="color:var(--gold);font-style:normal">Pulse</em></div>
-  <p style="margin-bottom:12px">Nigeria · Launching in Lagos · <a href="/stays">Places to stay</a> · <a href="https://app.city-pulse.live">Open the app</a></p>
+  <p style="margin-bottom:12px">Nigeria · Launching in Lagos · <a href="/stays">Places to stay</a><template class="at-launch"> · <a href="https://app.city-pulse.live">Open the app</a></template></p>
   <p><a href="mailto:hello@city-pulse.live">hello@city-pulse.live</a> &nbsp;·&nbsp; <a href="/privacy">Privacy</a> &nbsp;·&nbsp; <a href="/terms">Terms</a> &nbsp;·&nbsp; <a href="/delete-account">Delete your account</a></p>
   <p style="margin-top:16px">© 2026 CityPulse NG. All rights reserved.</p>
 </footer>
@@ -967,6 +967,11 @@ else{
   const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:0.07});
   document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
 }
+</script>
+<script type="module">
+// Launch switch: set LAUNCHED in /launch.js. Until then the "Open the app" links stay out of the page.
+import { LAUNCHED } from '/launch.js';
+if (LAUNCHED) document.querySelectorAll('template.at-launch').forEach((t) => t.replaceWith(t.content));
 </script>
 </body>
 </html>
